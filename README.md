@@ -1,64 +1,32 @@
-<h1 align="center">Olá 👋, sou Ivan Gabriel</h1>
+# Olá, eu sou Ivan Gabriel Magalhães Rodrigues
 
-<p align="center">Seja muito bem-vindo ao meu GitHub!</p>
+Desenvolvedor web em transição para **cibersegurança/TI**, de Ponta Porã (MS).
 
----
+Concluí o Técnico em Desenvolvimento de Sistemas no Senac (aguardando a emissão do certificado) e estou finalizando o Técnico em Informática Integrado no IFMS. Atualmente estudo no curso Nivelamento do programa **Hackers do Bem**.
 
-### 🚀 Sobre Mim
+## Formação e certificados
 
-Sou um entusiasta da tecnologia e apaixonado por desenvolvimento de software. Atualmente, estou aprofundando meus conhecimentos em:
+- Técnico em Desenvolvimento de Sistemas — Senac
+- Técnico em Informática Integrado — IFMS (em finalização)
+- Introdução à Cibersegurança — Cisco
+- Linux Essentials — Cisco
+- Python Essentials 1 — Cisco
+- Git e GitHub — Cisco
+- Inglês intermediário
 
-- 🐍 Python
-- 🟩 NodeJS
-- ☕ Java
+## Projetos em destaque
 
-Faço parte do projeto de pesquisa **ArcEdu**, onde aplicamos tecnologia para transformar a educação.
+- [cosmic-wallpaper](https://github.com/Ivanzitus/cosmic-wallpaper) — gerenciador de papéis de parede estáticos e animados para COSMIC/Wayland no Linux, em Python e GTK4.
+- [ArcEdu](https://github.com/Ivanzitus/ArcEdu) — projeto acadêmico do IFMS que integra videogames à educação, com API em Flask e MySQL.
+- [GuiaVital](https://github.com/Ivanzitus/GuiaVital) — plataforma voltada à acessibilidade da informação sobre saúde, com front-end web e back-end em FastAPI.
+- [Visual-para-o-YT-dlp](https://github.com/Ivanzitus/Visual-para-o-YT-dlp) — interface web local para o yt-dlp, com Flask e FFmpeg.
+- [wik-rick-and-morty](https://github.com/Ivanzitus/wik-rick-and-morty) — wiki de personagens de Rick and Morty consumindo uma API pública, com Vue, Ionic e TypeScript.
 
-📫 **Contato:** ivangabrielmagalhaesrodrigues@gmail.com
+## Tecnologias
 
----
+Python · Linux · SQL/MySQL · PHP · JavaScript/TypeScript · React · Vue · Flask · FastAPI · Git/GitHub
 
-### 🌐 Conecte-se Comigo
+## Contato
 
-<p>
-  <a href="https://www.linkedin.com/in/ivan-gabriel-magalhães-rodrigues-481164305/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="40" height="40"/>
-  </a>
-  <a href="https://www.instagram.com/seil.a8309?igsh=YXF6d21xamM3OWt1" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1200px-Instagram_logo_2016.svg.png" alt="Instagram" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-### 🛠️ Tecnologias e Ferramentas
-
-#### Linguagens e Frameworks
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-</p>
-
-#### Banco de Dados e Ferramentas
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="NPM" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="100" height="40"/>
-</p>
-
-#### Outros
-
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-  <img src="https://img.shields.io/badge/STEM-000000?style=for-the-badge&logo=stem&logoColor=white" alt="STEM">
-</p>
-
----
+- LinkedIn: [linkedin.com/in/ivan-gabriel-rodrigues](https://www.linkedin.com/in/ivan-gabriel-rodrigues/)
+- Localização: Ponta Porã, MS — aberto a oportunidades presenciais/híbridas na região e remotas no Brasil.
